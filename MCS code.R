@@ -10,8 +10,6 @@
 # ─────────────────────────────────────────────────────────────────────────────
 
 #Load dataset
-getwd()
-setwd("/Users/stutisinha/Desktop/MSc Epidemiology/Student Job/DKFZ/Metastatic Cancer Survivorship")
 data <- read_sas("caesar_auswertedatensatz_200228.sas7bdat")
 
 
